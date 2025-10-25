@@ -1,0 +1,73 @@
+/* src/app/globals.css */
+/* @import "tailwindcss"; */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --max-w: 900px;
+  --muted: #666;
+}
+
+body {
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 0;
+  background: #f7fafc;
+  color: #0f172a;
+}
+
+.container {
+  max-width: var(--max-w);
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.06);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 { margin: 0 0 8px 0; } 
+p.muted { color: var(--muted); margin: 0 0 16px 0; }
+
+input, select, button {
+  font-size: 14px;
+  padding: 8px 10px;
+  border: 1px solid #e6e9ef;
+  border-radius: 6px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e6eefb;
+  color: #0f172a;
+  border: 1px solid #dbeafe;
+}
+
+.ticket {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #eef2ff;
+  margin-bottom: 10px;
+}
+.inline { display:inline-block; }
+.row { display:flex; gap:12px; align-items:center; }
+.col { display:flex; flex-direction:column; gap:8px; }
+.small { font-size: 13px; color: var(--muted); }
+
+html,body,#root {
+  height: 100%;
+}
+
+/* Remove @apply usage — body classes will be added in layout.tsx instead */
